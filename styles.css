@@ -1,0 +1,133 @@
+body {
+	background-color: #C4D3DC;
+	padding-left: 100px;
+	width: 700px;
+}
+html {
+	width: 100%;
+}
+
+h1 {
+	color: #9F2A13;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: xx-large;
+}
+h3 {
+	color: #9F2A13;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	border-bottom-style: solid;
+	border-bottom-color: #9F2A13;
+	border-bottom-width: 1px;
+	font-size: large;
+}
+h5 {
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: small;
+	margin-top: 20px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+	color: #000;
+}
+p {
+	font-size: small;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	text-align: justify;
+	width: 600px;
+	padding: 0px;
+	margin: 0px;
+}
+ul {
+	margin: 0px;
+	padding-top: 0px;
+	padding-right: 0px;
+	padding-bottom: 0px;
+	padding-left: 20px;
+	width: 90%;
+}
+
+li {
+	list-style-type: circle;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: small;
+	margin-left: 40px;
+}
+
+.contacts {
+	color: #000;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: medium;
+	margin-top: 3px;
+}
+.QR {
+	border: 1px solid #9F2A13;
+	background-color: #C4D3DC;
+	clear: both;
+	position: relative;
+	right: 50px;
+	float: right;
+	top: -50px;
+}
+
+.indent {
+	width: 570px;
+	padding-left: 30px;
+}
+.stronghref:link {
+	color: #9F2A13;
+	text-decoration: none;
+}
+.stronghref:visited {
+	color: #9F2A13;
+	text-decoration: none;
+}
+.stronghref:hover {
+	color: #C4D3DC;
+	background-color: #9F2A13;
+}
+
+.ignorehrefincontacts:link {
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	text-align: justify;
+	text-decoration:none;
+	color: black;
+}
+.ignorehrefincontacts:visited {
+	color: black;
+	text-decoration: none;
+}
+.ignorehrefincontacts:hover {
+	color: black;
+	text-decoration: none;
+	border-bottom: 1px solid #9F2A13;
+}
+
+.lightlink:link {
+	color: black;
+	text-decoration: none;
+	border-bottom: 1px dashed #9F2A13;
+}
+.lightlink:visited {
+	color: black;
+	text-decoration: none;
+	border-bottom: 1px dashed #9F2A13;
+}
+.lightlink:hover {
+	color: black;
+	text-decoration: none;
+	border-bottom: 2px dashed #9F2A13;
+}
+
+.russianPhoneContainer {
+	display: none;
+}
+
+.usPhoneContainer {
+	display: inline;
+}
+
+.cvTextContainer {
+    display: none;
+}
+    
+}
